@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Hyper-realistic spoken English conversation studio with lifelike AI voice partners and real-time pronunciation coaching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
